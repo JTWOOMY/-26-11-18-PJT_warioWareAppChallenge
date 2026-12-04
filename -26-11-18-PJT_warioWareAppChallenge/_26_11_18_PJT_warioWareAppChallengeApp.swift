@@ -11,7 +11,7 @@ import SwiftUI
 struct _26_11_18_PJT_warioWareAppChallengeApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            gameChanger()
         }
     }
 }
